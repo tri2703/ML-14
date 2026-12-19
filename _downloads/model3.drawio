@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Trang-1" id="vibRNoAga-KvN3c7nX5f">
-    <mxGraphModel dx="2779" dy="2179" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1505" dy="1520" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -75,7 +75,7 @@
         </mxCell>
         <mxCell id="VkpfwsPIlf9RYTtgY7Ll-53" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=1;fontSize=14;fontStyle=1" target="VkpfwsPIlf9RYTtgY7Ll-51" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="440" y="-320" as="sourcePoint" />
+            <mxPoint x="440" y="-310" as="sourcePoint" />
             <mxPoint x="-150" y="-150" as="targetPoint" />
           </mxGeometry>
         </mxCell>
@@ -91,7 +91,7 @@
         <mxCell id="VkpfwsPIlf9RYTtgY7Ll-55" edge="1" parent="1" source="VkpfwsPIlf9RYTtgY7Ll-35" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeWidth=1;fontSize=14;fontStyle=1" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="-310" y="-100" as="sourcePoint" />
-            <mxPoint x="-480" y="-320" as="targetPoint" />
+            <mxPoint x="-480" y="-310" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="VkpfwsPIlf9RYTtgY7Ll-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=1;fontSize=14;fontStyle=1" value="&lt;font&gt;&lt;span&gt;Conv2&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font&gt;&lt;span&gt;k=3&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;&lt;span&gt;s=1&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;&lt;span&gt;p=1&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
